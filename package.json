@@ -1,0 +1,38 @@
+{
+  "name": "partnership-k1-basis-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for 2026 IRS Form 1065 / Schedule K-1 Item L Tax Basis Capital Account tie-outs ($0.00 variance), Section 705 Outside Tax Basis & Section 731(a) excess distribution gain, strict 4-tier partner loss limitations (§ 704(d), § 465 At-Risk, § 469 Passive, and 2026 § 461(l) $256K/$512K Excess Business Loss), and Box 20 Code Z/AJ summaries.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "partnership-k1-basis": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "form-1065",
+    "schedule-k1",
+    "partnership-tax",
+    "outside-basis",
+    "section-461l",
+    "irs",
+    "cpa",
+    "tax-basis",
+    "nodejs",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://k1sheet.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/partnership-k1-basis-cli.git"
+  }
+}
